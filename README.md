@@ -238,38 +238,4 @@ curl http://localhost:8000/health
 
 ---
 
-## 🐙 Uploading to GitHub
 
-To push this repository to your GitHub account:
-
-```bash
-# 1. Initialize git (if not already done)
-git init
-
-# 2. Stage all project files
-git add .
-
-# 3. Create initial commit
-git commit -m "feat: complete Business Operations Deep Agent with LangGraph, RAG, and FastAPI"
-
-# 4. Link your GitHub remote repository
-# Replace <YOUR-GITHUB-USERNAME> and <REPO-NAME> with your actual details:
-git remote add origin https://github.com/<YOUR-GITHUB-USERNAME>/Business_operation_deep_agents.git
-
-# 5. Push to GitHub main branch
-git branch -M main
-git push -u origin main
-```
-
----
-
-## 🎥 Demonstration Video Recording Script (2 Minutes)
-
-Use this storyboard while recording a Loom, OBS, or screen walkthrough:
-
-| Time | Visual on Screen | Spoken Narration |
-| :--- | :--- | :--- |
-| **0:00 - 0:30** | Swagger UI (`/docs`) or Architecture Diagram in README | *"Welcome. Today we're showcasing an autonomous Business Operations Deep Agent built with LangGraph. Instead of humans juggling ERPs, policy documents, and payment portals, this agent ingests natural-language requests, queries records, retrieves SOP policies via RAG, and safely triggers action APIs."* |
-| **0:30 - 1:00** | Run `python scripts/record_demo.py` or execute `/api/v1/agent/run` in Swagger UI | *"Here, customer #4928 reports a damaged order #1082. Watch the LangGraph state machine: First, it queries our database to find Sarah Connor is a Gold VIP. Second, it uses semantic RAG to pull our Damaged Goods SOP. Third, it evaluates the $89.50 order against our $200 limit and autonomously disburses the refund with an RMA number."* |
-| **1:00 - 1:30** | Scenario 2 in terminal (Order #1083, $249.00) | *"Next, we test our safety guardrail. When Order #1083 is requested for refund at $249, the agent recognizes it exceeds the autonomous threshold. Rather than executing the payment API, it escalates with `requires_human_review = True`, safeguarding company funds."* |
-| **1:30 - 2:00** | Test suite (`pytest -v`) and code structure | *"The entire system is covered with comprehensive unit and API tests, includes idempotent transaction keys to prevent duplicate payouts, and runs in Docker ready for cloud deployment. Thank you!"* |
